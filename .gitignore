@@ -1,0 +1,62 @@
+# Byte-compiled / Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Matplotlib & local caches
+.matplotlib/
+.cache/
+
+# Uploaded marksheet PDFs & sensitive student data
+uploads/*
+!uploads/.gitkeep
+data/*
+!data/.gitkeep
+*.pdf
+*.csv
+*.xlsx
+*.xls
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+
+# Generated PDF reports
+reports/*
+!reports/.gitkeep
+
+# Temporary files & logs
+*.tmp
+*.temp
+*.bak
+*.log
+tmp/
+temp/
+
+# Streamlit secrets & credentials
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS & IDE metadata
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+.vscode/
+.idea/
